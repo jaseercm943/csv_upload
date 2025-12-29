@@ -20,6 +20,7 @@ const ImportData = () => {
             toast.error("Please upload a CSV file");
             setFile(null)
             setTableData(null)
+            setSuccess("")
             return; //not selecting the file
         }
         setFile(selectedFile); //if the file is "csv" then select it to upload
